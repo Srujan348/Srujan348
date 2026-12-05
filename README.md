@@ -1,147 +1,226 @@
 <!--
-  GitHub Profile README
-  Designed with modern dark UI aesthetics, skillicons, and GitHub stats.
+  GitHub Profile README — Srujan S (@Srujan348)
+  Aesthetic: Dashing Classic (Midnight Obsidian, Ivory & Champagne Gold)
+  Local Animated SVGs: ./assets/*.svg | Contribution Snake Action: ./.github/workflows/snake.yml
 -->
 
 <div align="center">
 
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,45:312e81,100:06b6d4&height=190&section=header&text=Srujan%20S&fontSize=54&fontColor=ffffff&fontAlignY=36&desc=Full-Stack%20Developer%20%7C%20Competitive%20Programmer%20%7C%20ISE%20Student&descAlignY=58&descSize=16" width="100%" alt="Srujan profile banner" />
+  <a href="https://github.com/Srujan348">
+    <img src="./assets/hero-banner.svg" width="100%" alt="Srujan S — Information Science & Engineering | AI, Full-Stack & Systems" />
+  </a>
+
+  <br />
 
   <a href="https://github.com/Srujan348">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=900&color=22D3EE&center=true&vCenter=true&width=650&lines=Building+robust+backends+%26+modern+UIs;Solving+complex+algorithmic+challenges;Exploring+Cloud%2C+AI+%26+Systems+Engineering" alt="Animated introduction" />
+    <img src="https://readme-typing-svg.demolab.com?font=Cormorant+Garamond&style=italic&weight=600&size=22&duration=3200&pause=950&color=D4AF37&center=true&vCenter=true&width=720&lines=Architecting+resilient+backends+%26+refined+interfaces.;Engineering+AI+RAG+pipelines%2C+cloud+VPCs%2C+and+fast+storage.;Solving+algorithmic+challenges+with+clarity+and+discipline." alt="Animated Engineering Tagline" />
   </a>
 
   <p>
     <a href="https://github.com/Srujan348?tab=repositories">
-      <img src="https://img.shields.io/badge/Explore-My%20Projects-0891b2?style=for-the-badge&logo=github&logoColor=white" alt="My projects" />
+      <img src="https://img.shields.io/badge/Repositories-17%2B-0D1117?style=for-the-badge&logo=github&logoColor=D4AF37&labelColor=161B22" alt="Repositories" />
+    </a>
+    <a href="https://www.linkedin.com/in/srujan-s-419098363/">
+      <img src="https://img.shields.io/badge/LinkedIn-Connect-0D1117?style=for-the-badge&logo=linkedin&logoColor=D4AF37&labelColor=161B22" alt="LinkedIn" />
     </a>
     <a href="mailto:ssrujan348@gmail.com">
-      <img src="https://img.shields.io/badge/Contact-Get%20in%20touch-4f46e5?style=for-the-badge&logo=gmail&logoColor=white" alt="Contact me" />
+      <img src="https://img.shields.io/badge/Email-Inquire-0D1117?style=for-the-badge&logo=gmail&logoColor=D4AF37&labelColor=161B22" alt="Email" />
     </a>
+    <a href="https://github.com/Srujan348/LeetCode">
+      <img src="https://img.shields.io/badge/LeetCode-46%2B%20Solved-0D1117?style=for-the-badge&logo=leetcode&logoColor=D4AF37&labelColor=161B22" alt="LeetCode Archive" />
+    </a>
+    <img src="https://komarev.com/ghpvc/?username=Srujan348&label=Profile%20Views&color=D4AF37&style=for-the-badge&labelColor=161B22" alt="Profile Views" />
   </p>
 
+  <br />
+  <img src="./assets/gold-divider.svg" width="100%" alt="" />
+
 </div>
 
----
+## I. Executive Dossier
 
-## 👋 About Me
+> *"Simplicity is prerequisite for reliability."* — **Edsger W. Dijkstra**
 
-Hi, I'm **Srujan S** — an Information Science & Engineering student at GM University in Davangere, Karnataka. I am passionate about building robust backend architectures, dynamic user interfaces, and solving complex algorithmic challenges. 
-
-- 🔭 **Building:** Full-stack web applications (React, Flask, Spring Boot) and hardware/IoT robotics (Arduino).
-- 🧠 **Solving:** Competitive programming challenges on LeetCode using C++, Java, and Python 3 (Dynamic Programming, Graph Theory, Bit Manipulation).
-- 🌱 **Learning:** Completed specialized training in Quantum Computing & Algorithms (ACM India & Gyanspring Foundation).
-- 🛠️ **Hackathons:** Built an AI-Powered Smart Campus Assistant integrating the Gemini API during the AAVISHKARA '26 hackathon.
-- 💼 **Beyond Code:** Bilingual (English & Kannada) with hands-on experience managing business operations and wholesale logistics.
-
----
-
-## ⚡ Tech Stack
+I am **Srujan S**, an **Information Science & Engineering** student at **GM University** (Harihar / Davangere, Karnataka). My work spans full-stack web engineering, applied Generative AI & RAG systems, AWS cloud networking, and low-level file architectures in C++.
 
 <div align="center">
-
-**Languages**
-<br>
-<img src="https://skillicons.dev/icons?i=cpp,java,python,ts,javascript,html,css" alt="C++, Java, Python, TypeScript, JavaScript, HTML, CSS" />
-
-**Frameworks, Libraries & Databases**
-<br>
-<img src="https://skillicons.dev/icons?i=react,tailwind,flask,spring,mongodb,kafka" alt="React, Tailwind, Flask, Spring Boot, MongoDB, Kafka" />
-
-**Tools, Cloud & Hardware**
-<br>
-<img src="https://skillicons.dev/icons?i=aws,gcp,git,github,vscode,arduino" alt="AWS, GCP, Git, GitHub, VS Code, Arduino" />
-
+  <img src="./assets/terminal-dossier.svg" width="92%" alt="Srujan S — Animated Engineering Dossier" />
 </div>
 
----
-
-## 🚀 Featured Projects
+<br />
 
 <table width="100%">
   <tr>
     <td width="50%" valign="top">
-      <h3>🏛️ Midas Core</h3>
-      <p>A robust financial transaction processor implementing validation rules, balance updates, and stream processing.</p>
-      <p><strong>Focus:</strong> Java Spring Boot &middot; Apache Kafka &middot; H2 Database &middot; JPA</p>
+      <strong>🎓 Academic &amp; Certifications</strong>
+      <ul>
+        <li><strong>GM University:</strong> B.E. in Information Science &amp; Engineering</li>
+        <li><strong>J.P. Morgan Chase &amp; Co. (Forage):</strong> Advanced Software Engineering (<em>Midas Core</em>)</li>
+        <li><strong>ACM India &amp; Gyanspring:</strong> Quantum Computing &amp; Algorithms Training</li>
+        <li><strong>EWB Cloud Labs:</strong> AWS Architect Associate Track (VPC Peering &amp; Routing)</li>
+      </ul>
     </td>
     <td width="50%" valign="top">
-      <h3>🤖 AI Smart Campus Assistant</h3>
-      <p>A role-based dashboard application built under a single-day hackathon deadline featuring live database interactions.</p>
-      <p><strong>Focus:</strong> Python Flask &middot; Google Gemini API &middot; MongoDB</p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🌐 ResolveAI & GMinsta</h3>
-      <p>Full-stack platforms demonstrating system architecture, REST APIs, grievance redressal flows, and social media UML modeling.</p>
-      <p><strong>Focus:</strong> React &middot; Tailwind CSS &middot; Python/Flask &middot; Streamlit</p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>🔥 DIY Fire-Fighting Robot</h3>
-      <p>An IoT hardware project capable of automated sensor polling, motor direction control, and automated water spraying.</p>
-      <p><strong>Focus:</strong> Arduino Uno &middot; L298N Motor Driver &middot; IR Sensors</p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🗄️ C++ ISAM File System</h3>
-      <p>A systems-level military command file management engine incorporating variable-length record buffers and direct random access.</p>
-      <p><strong>Focus:</strong> C++ &middot; Systems Engineering &middot; Disk I/O Optimization</p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>🗺️ A* Route Optimization</h3>
-      <p>Algorithm analysis and architecture documentation on graph search pathfinding applied to Google Maps navigation systems.</p>
-      <p><strong>Focus:</strong> Graph Theory &middot; Algorithms &middot; Technical Writing</p>
+      <strong>⚡ Milestones &amp; Operations</strong>
+      <ul>
+        <li><strong>AAVISHKARA '26 Hackathon:</strong> Engineered an AI Smart Campus Assistant with RAG in a 1-day sprint</li>
+        <li><strong>Full-Stack Internship Track:</strong> Shipped 15 progressive modules from React UI to Vitest suites</li>
+        <li><strong>Hardware &amp; Robotics:</strong> Built an autonomous Arduino Uno fire-fighting robot</li>
+        <li><strong>Leadership &amp; Languages:</strong> Bilingual (English &amp; Kannada) &middot; Wholesale &amp; business operations</li>
+      </ul>
     </td>
   </tr>
 </table>
 
-> To link a project to its repository, wrap the title in an anchor tag like this:
-> `<h3><a href="https://github.com/Srujan348/midas-core">🏛️ Midas Core</a></h3>`
+<div align="center">
+  <br />
+  <img src="./assets/gold-divider.svg" width="100%" alt="" />
+</div>
 
----
+## II. Engineering Pillars
 
-## 📊 GitHub at a Glance
+<div align="center">
+  <img src="./assets/engineering-pillars.svg" width="100%" alt="Four Engineering Pillars: Applied AI, Full-Stack Architecture, Cloud & Security, Systems & Algorithms" />
+</div>
+
+<div align="center">
+  <br />
+  <img src="./assets/gold-divider.svg" width="100%" alt="" />
+</div>
+
+## III. Technical Repertoire
 
 <div align="center">
 
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Srujan348&show_icons=true&hide_border=true&rank_icon=github&theme=tokyonight&bg_color=0d1117&title_color=22d3ee&icon_color=818cf8&text_color=c9d1d9" alt="GitHub statistics" />
-  
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Srujan348&layout=compact&hide_border=true&theme=tokyonight&bg_color=0d1117&title_color=22d3ee&text_color=c9d1d9" alt="Most used programming languages" />
-
-  <br />
-
-  <img src="https://streak-stats.demolab.com?user=Srujan348&hide_border=true&background=0D1117&ring=22D3EE&fire=818CF8&currStreakLabel=22D3EE&sideLabels=C9D1D9&dates=8B949E&currStreakNum=FFFFFF&sideNums=FFFFFF" alt="GitHub contribution streak" />
+| Layer | Stack &amp; Tooling |
+| :--- | :--- |
+| **Core Languages** | <img src="https://skillicons.dev/icons?i=cpp,java,python,ts,javascript,html,css&theme=dark" alt="C++, Java, Python, TypeScript, JavaScript, HTML, CSS" /> |
+| **Frameworks, APIs &amp; AI** | <img src="https://skillicons.dev/icons?i=react,nodejs,express,flask,fastapi,spring,tailwind,kafka&theme=dark" alt="React, Node.js, Express, Flask, FastAPI, Spring, Tailwind CSS, Apache Kafka" /> |
+| **Data, Cloud &amp; Verification** | <img src="https://skillicons.dev/icons?i=mongodb,mysql,aws,gcp,git,github,vscode,postman,vitest,arduino&theme=dark" alt="MongoDB, MySQL, AWS, GCP, Git, GitHub, VS Code, Postman, Vitest, Arduino" /> |
 
 </div>
 
----
+<div align="center">
+  <br />
+  <img src="./assets/gold-divider.svg" width="100%" alt="" />
+</div>
 
-## 🤝 Let's Connect
+## IV. Selected Works
+
+<table width="100%">
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/Srujan348/campus-assistent">🏛️ GMU CampusMind AI</a></h3>
+      <p>AI-powered smart campus assistant featuring a Retrieval-Augmented Generation (RAG) pipeline, RESTful CRUD endpoints, and live MongoDB Atlas persistence — engineered under a single-day hackathon deadline.</p>
+      <p><code>Python</code> &middot; <code>Flask</code> &middot; <code>MongoDB Atlas</code> &middot; <code>Gemini API</code></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/Srujan348/AUTOMATED-BENIFIT-DISCAVARY">⚖️ Automated Benefit Discovery</a></h3>
+      <p>Intelligent scheme and benefit discovery platform pairing FastAPI services and automated web scraping with generative AI reasoning and a responsive frontend.</p>
+      <p><code>Python</code> &middot; <code>FastAPI</code> &middot; <code>BeautifulSoup4</code> &middot; <code>Gemini AI</code></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/Srujan348/SDM_INTERN">🧩 Full-Stack Engineering Suite</a></h3>
+      <p>15-task full-stack progression spanning React hooks &amp; component primitives, Express/Mongoose/Zod APIs, bcrypt + JWT auth, RBAC, Cloudinary uploads, security hardening, and Vitest/Supertest tests.</p>
+      <p><code>React</code> &middot; <code>Node.js</code> &middot; <code>Express</code> &middot; <code>MongoDB</code> &middot; <code>JWT</code> &middot; <code>Vitest</code></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/Srujan348/forage-midas">🏦 Midas Core (JPMC Forage)</a></h3>
+      <p>Financial transaction core built for the JPMorgan Chase Advanced Software Engineering simulation, implementing Kafka event consumption, validation rules, and persistent ledger balances.</p>
+      <p><code>Java</code> &middot; <code>Spring Boot</code> &middot; <code>Apache Kafka</code> &middot; <code>JPA</code> &middot; <code>H2</code></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/Srujan348/Military-Command-File-Management-System">🗄️ Military Command File System</a></h3>
+      <p>Systems-level C++ file management engine built from scratch without SQL/DBMS dependencies, featuring Direct/Random Access hashing, memory-indexed ISAM binary search, and variable-length record buffers.</p>
+      <p><code>C++</code> &middot; <code>ISAM</code> &middot; <code>Direct Disk I/O</code> &middot; <code>File Structures</code></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/Srujan348/AWS-PROJECT">☁️ AWS VPC Peering &amp; Private Routing</a></h3>
+      <p>Dual-VPC cloud network architecture linking isolated private subnets across non-overlapping CIDRs via VPC Peering, custom route tables, stateful ICMP/SSH firewalls, and Bastion <code>ProxyJump</code> administration.</p>
+      <p><code>AWS VPC</code> &middot; <code>EC2</code> &middot; <code>Bastion Host</code> &middot; <code>Cloud Security</code></p>
+    </td>
+  </tr>
+</table>
+
+<details>
+  <summary><strong>📂 Additional Repositories, DSA Archive &amp; Hardware Projects</strong></summary>
+  <br />
+  <ul>
+    <li><a href="https://github.com/Srujan348/LeetCode"><strong>LeetCode Algorithmic Archive</strong></a> — 46+ Python solutions across Dynamic Programming, Graph Theory, Union-Find, Binary Indexed Trees, Monotonic Stacks, and Bit Manipulation.</li>
+    <li><a href="https://github.com/Srujan348/srujan-portfolio"><strong>Classic HTML5/CSS3 Portfolio</strong></a> — Zero-dependency responsive portfolio engineered with pure semantic HTML5 and CSS3.</li>
+    <li><a href="https://github.com/Srujan348/weather_app"><strong>Weather App</strong></a> &amp; <a href="https://github.com/Srujan348/dom_events_app"><strong>DOM Events Lab</strong></a> &amp; <a href="https://github.com/Srujan348/responsive_layout"><strong>Responsive Layout</strong></a> — Frontend engineering studies in async data fetching and interactive DOM state.</li>
+    <li><strong>DIY Fire-Fighting Robot (IoT):</strong> Embedded robotics prototype on Arduino Uno using IR flame sensors, an L298N motor driver, and automated water-pump actuation.</li>
+  </ul>
+</details>
+
+<div align="center">
+  <br />
+  <img src="./assets/gold-divider.svg" width="100%" alt="" />
+</div>
+
+## V. Engineering Telemetry
+
+<div align="center">
+
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Srujan348&theme=github_dark" alt="Srujan S GitHub Profile Summary" />
+
+  <br />
+
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Srujan348&theme=github_dark" alt="Srujan S GitHub Stats" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Srujan348&theme=github_dark" alt="Srujan S Repos Per Language" />
+
+  <br />
+
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Srujan348&theme=github_dark" alt="Srujan S Most Committed Languages" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Srujan348&theme=github_dark&utcOffset=5.5" alt="Srujan S Productive Time (IST)" />
+
+  <br />
+
+  <img src="https://streak-stats.demolab.com?user=Srujan348&hide_border=false&background=0D1117&border=2E343B&ring=D4AF37&fire=D4AF37&currStreakLabel=D4AF37&sideLabels=E6EDF3&dates=8B949E&currStreakNum=FFFFFF&sideNums=FFFFFF" alt="GitHub Contribution Streak" />
+
+  <!--
+    CONTRIBUTION SNAKE ANIMATION (Ready to activate!):
+    1. Push this repo (including .github/workflows/snake.yml) to Srujan348/Srujan348
+    2. Run the "Generate Contribution Snake" workflow once from the Actions tab
+    3. Uncomment the <picture> block below to display your live animated snake:
+
+  <br /><br />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Srujan348/Srujan348/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Srujan348/Srujan348/output/github-contribution-grid-snake.svg" />
+    <img alt="GitHub Contribution Grid Snake Animation" src="https://raw.githubusercontent.com/Srujan348/Srujan348/output/github-contribution-grid-snake-dark.svg" />
+  </picture>
+  -->
+
+</div>
+
+<div align="center">
+  <br />
+  <img src="./assets/gold-divider.svg" width="100%" alt="" />
+</div>
+
+## VI. Correspondence
 
 <div align="center">
 
   <a href="https://github.com/Srujan348">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+    <img src="https://img.shields.io/badge/GitHub-@Srujan348-0D1117?style=for-the-badge&logo=github&logoColor=D4AF37&labelColor=161B22" alt="GitHub" />
   </a>
-
   <a href="https://www.linkedin.com/in/srujan-s-419098363/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+    <img src="https://img.shields.io/badge/LinkedIn-Srujan%20S-0D1117?style=for-the-badge&logo=linkedin&logoColor=D4AF37&labelColor=161B22" alt="LinkedIn" />
   </a>
-
   <a href="mailto:ssrujan348@gmail.com">
-    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+    <img src="https://img.shields.io/badge/Email-ssrujan348%40gmail.com-0D1117?style=for-the-badge&logo=gmail&logoColor=D4AF37&labelColor=161B22" alt="Email" />
   </a>
 
   <br /><br />
 
- 
+  <a href="https://github.com/Srujan348">
+    <img src="./assets/footer-crest.svg" width="100%" alt="Srujan S — Closing Crest" />
+  </a>
 
-  <p><i>“Optimizing code, building solutions, and learning every day.”</i></p>
-
-</div>
-
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:06b6d4,50:312e81,100:0f172a&height=100&section=footer" width="100%" alt="" />
 </div>
