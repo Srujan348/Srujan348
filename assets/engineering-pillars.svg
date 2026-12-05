@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 210" width="100%" height="210" role="img" aria-label="Srujan S — Four Pillars of Engineering">
+  <defs>
+    <linearGradient id="cardBg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#121822" />
+      <stop offset="100%" stop-color="#0C1017" />
+    </linearGradient>
+    <style>
+      .num { font-family: Georgia, "Times New Roman", serif; fill: #D4AF37; font-size: 13px; letter-spacing: 2px; }
+      .title { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; fill: #E6EDF3; font-size: 16px; font-weight: 700; }
+      .desc { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; fill: #8B949E; font-size: 12.5px; }
+      .tag { font-family: "SFMono-Regular", Consolas, monospace; fill: #D4AF37; font-size: 11px; }
+      .pulse { animation: iconPulse 2.8s ease-in-out infinite; }
+      .pulse2 { animation: iconPulse 2.8s ease-in-out 0.7s infinite; }
+      .pulse3 { animation: iconPulse 2.8s ease-in-out 1.4s infinite; }
+      .pulse4 { animation: iconPulse 2.8s ease-in-out 2.1s infinite; }
+      .rot { transform-origin: 943px 48px; animation: spinSlow 14s linear infinite; }
+      @keyframes iconPulse {
+        0%, 100% { opacity: 0.55; }
+        50% { opacity: 1; }
+      }
+      @keyframes spinSlow {
+        from { transform: rotate(0deg); }
+        to { transform: rotate(360deg); }
+      }
+    </style>
+  </defs>
+
+  <!-- Pillar 1 -->
+  <g>
+    <rect x="8" y="10" width="282" height="190" rx="10" fill="url(#cardBg)" stroke="#D4AF37" stroke-opacity="0.35" stroke-width="1" />
+    <circle class="pulse" cx="44" cy="48" r="14" fill="none" stroke="#D4AF37" stroke-width="1.5" />
+    <circle class="pulse" cx="44" cy="48" r="4" fill="#D4AF37" />
+    <text x="70" y="53" class="num">PILLAR 01</text>
+    <text x="26" y="96" class="title">Applied AI &amp; RAG</text>
+    <text x="26" y="120" class="desc">Retrieval pipelines, LLM tooling,</text>
+    <text x="26" y="138" class="desc">and automated discovery engines.</text>
+    <line x1="26" y1="156" x2="268" y2="156" stroke="#30363D" stroke-width="1" />
+    <text x="26" y="178" class="tag">Gemini API &#8226; Flask &#8226; FastAPI</text>
+  </g>
+
+  <!-- Pillar 2 -->
+  <g>
+    <rect x="308" y="10" width="282" height="190" rx="10" fill="url(#cardBg)" stroke="#D4AF37" stroke-opacity="0.35" stroke-width="1" />
+    <g class="pulse2" stroke="#D4AF37" stroke-width="1.5" fill="none">
+      <rect x="331" y="36" width="24" height="10" rx="2" />
+      <rect x="331" y="50" width="24" height="10" rx="2" />
+    </g>
+    <text x="368" y="53" class="num">PILLAR 02</text>
+    <text x="326" y="96" class="title">Full-Stack Architecture</text>
+    <text x="326" y="120" class="desc">Modular UIs, REST &amp; event-driven</text>
+    <text x="326" y="138" class="desc">APIs, schema validation &amp; testing.</text>
+    <line x1="326" y1="156" x2="568" y2="156" stroke="#30363D" stroke-width="1" />
+    <text x="326" y="178" class="tag">React &#8226; Node &#8226; Spring &#8226; MongoDB</text>
+  </g>
+
+  <!-- Pillar 3 -->
+  <g>
+    <rect x="608" y="10" width="282" height="190" rx="10" fill="url(#cardBg)" stroke="#D4AF37" stroke-opacity="0.35" stroke-width="1" />
+    <path class="pulse3" d="M 643 34 L 656 40 L 656 50 C 656 58 643 64 643 64 C 643 64 630 58 630 50 L 630 40 Z" fill="none" stroke="#D4AF37" stroke-width="1.5" />
+    <text x="668" y="53" class="num">PILLAR 03</text>
+    <text x="626" y="96" class="title">Cloud &amp; Security</text>
+    <text x="626" y="120" class="desc">Isolated VPC peering, Bastion SSH,</text>
+    <text x="626" y="138" class="desc">JWT authentication &amp; RBAC controls.</text>
+    <line x1="626" y1="156" x2="868" y2="156" stroke="#30363D" stroke-width="1" />
+    <text x="626" y="178" class="tag">AWS VPC &#8226; Bastion &#8226; JWT &#8226; Zod</text>
+  </g>
+
+  <!-- Pillar 4 -->
+  <g>
+    <rect x="908" y="10" width="284" height="190" rx="10" fill="url(#cardBg)" stroke="#D4AF37" stroke-opacity="0.35" stroke-width="1" />
+    <circle class="rot" cx="943" cy="48" r="13" fill="none" stroke="#D4AF37" stroke-width="1.5" stroke-dasharray="5 4" />
+    <circle class="pulse4" cx="943" cy="48" r="4" fill="#D4AF37" />
+    <text x="968" y="53" class="num">PILLAR 04</text>
+    <text x="926" y="96" class="title">Systems &amp; Algorithms</text>
+    <text x="926" y="120" class="desc">Custom ISAM &amp; direct-I/O engines,</text>
+    <text x="926" y="138" class="desc">plus competitive DSA in Python/C++.</text>
+    <line x1="926" y1="156" x2="1170" y2="156" stroke="#30363D" stroke-width="1" />
+    <text x="926" y="178" class="tag">C++ &#8226; ISAM &#8226; Python &#8226; Arduino</text>
+  </g>
+</svg>

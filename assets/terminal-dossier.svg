@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 326" width="100%" height="326" role="img" aria-label="Srujan S — Engineering Dossier Terminal">
+  <defs>
+    <linearGradient id="termBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B0F16" />
+      <stop offset="100%" stop-color="#111824" />
+    </linearGradient>
+    <linearGradient id="topBar" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#161C26" />
+      <stop offset="100%" stop-color="#1C2432" />
+    </linearGradient>
+    <style>
+      .mono {
+        font-family: "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace;
+        font-size: 13.5px;
+      }
+      .k { fill: #D4AF37; }
+      .s { fill: #A5D6FF; }
+      .b { fill: #8B949E; }
+      .g { fill: #7EE787; }
+      .w { fill: #E6EDF3; }
+      .cursor {
+        animation: blink 1.05s steps(2, start) infinite;
+      }
+      .line1 { opacity: 0; animation: fadeLine 0.5s ease-out 0.1s forwards; }
+      .line2 { opacity: 0; animation: fadeLine 0.5s ease-out 0.25s forwards; }
+      .line3 { opacity: 0; animation: fadeLine 0.5s ease-out 0.4s forwards; }
+      .line4 { opacity: 0; animation: fadeLine 0.5s ease-out 0.55s forwards; }
+      .line5 { opacity: 0; animation: fadeLine 0.5s ease-out 0.7s forwards; }
+      .line6 { opacity: 0; animation: fadeLine 0.5s ease-out 0.85s forwards; }
+      .line7 { opacity: 0; animation: fadeLine 0.5s ease-out 1.0s forwards; }
+      .line8 { opacity: 0; animation: fadeLine 0.5s ease-out 1.15s forwards; }
+      .line9 { opacity: 0; animation: fadeLine 0.5s ease-out 1.3s forwards; }
+      .line10 { opacity: 0; animation: fadeLine 0.5s ease-out 1.45s forwards; }
+      @keyframes blink {
+        0%, 49% { opacity: 1; }
+        50%, 100% { opacity: 0; }
+      }
+      @keyframes fadeLine {
+        from { opacity: 0; transform: translateX(-6px); }
+        to { opacity: 1; transform: translateX(0); }
+      }
+    </style>
+  </defs>
+
+  <!-- Terminal Card Frame -->
+  <rect x="2" y="2" width="916" height="322" rx="10" fill="url(#termBg)" stroke="#D4AF37" stroke-opacity="0.4" stroke-width="1.2" />
+
+  <!-- Title Bar -->
+  <path d="M 2 12 Q 2 2 12 2 L 908 2 Q 918 2 918 12 L 918 36 L 2 36 Z" fill="url(#topBar)" />
+  <line x1="2" y1="36" x2="918" y2="36" stroke="#D4AF37" stroke-opacity="0.22" stroke-width="1" />
+
+  <!-- Window Controls (Classic Gold/Bronze/Slate) -->
+  <circle cx="24" cy="19" r="5.5" fill="#D4AF37" />
+  <circle cx="44" cy="19" r="5.5" fill="#8B949E" />
+  <circle cx="64" cy="19" r="5.5" fill="#484F58" />
+
+  <text x="460" y="23" text-anchor="middle" class="mono" font-size="12" fill="#8B949E">
+    srujan@gmu-engineering ~ /dossier.json
+  </text>
+
+  <!-- Command Prompt -->
+  <text x="26" y="66" class="mono">
+    <tspan class="g">srujan@gmu</tspan><tspan class="b">:</tspan><tspan class="k">~</tspan><tspan class="b">$ </tspan><tspan class="w">cat dossier.json</tspan>
+  </text>
+
+  <!-- JSON Body -->
+  <text x="26" y="94" class="mono b line1">{</text>
+  <text x="46" y="118" class="mono line2"><tspan class="k">"name"</tspan><tspan class="b">: </tspan><tspan class="s">"Srujan S"</tspan><tspan class="b">,</tspan></text>
+  <text x="46" y="142" class="mono line3"><tspan class="k">"degree"</tspan><tspan class="b">: </tspan><tspan class="s">"B.E. Information Science &amp; Engineering @ GM University"</tspan><tspan class="b">,</tspan></text>
+  <text x="46" y="166" class="mono line4"><tspan class="k">"domains"</tspan><tspan class="b">: [</tspan><tspan class="s">"Generative AI &amp; RAG"</tspan><tspan class="b">, </tspan><tspan class="s">"Full-Stack Web"</tspan><tspan class="b">, </tspan><tspan class="s">"AWS VPC"</tspan><tspan class="b">, </tspan><tspan class="s">"C++ Systems"</tspan><tspan class="b">],</tspan></text>
+  <text x="46" y="190" class="mono line5"><tspan class="k">"credentials"</tspan><tspan class="b">: [</tspan><tspan class="s">"JPMC Forage (Midas Core)"</tspan><tspan class="b">, </tspan><tspan class="s">"AAVISHKARA '26"</tspan><tspan class="b">, </tspan><tspan class="s">"ACM Quantum Computing"</tspan><tspan class="b">],</tspan></text>
+  <text x="46" y="214" class="mono line6"><tspan class="k">"algorithms"</tspan><tspan class="b">: </tspan><tspan class="s">"46+ LeetCode solutions (DP, Graphs, Sliding Window, Bitmasks)"</tspan><tspan class="b">,</tspan></text>
+  <text x="46" y="238" class="mono line7"><tspan class="k">"languages_spoken"</tspan><tspan class="b">: [</tspan><tspan class="s">"English"</tspan><tspan class="b">, </tspan><tspan class="s">"Kannada"</tspan><tspan class="b">],</tspan></text>
+  <text x="46" y="262" class="mono line8"><tspan class="k">"availability"</tspan><tspan class="b">: </tspan><tspan class="g">"Open to internships &amp; engineering collaborations"</tspan></text>
+  <text x="26" y="286" class="mono b line9">}</text>
+
+  <!-- Active Cursor Prompt -->
+  <g class="line10">
+    <text x="26" y="308" class="mono" font-size="12">
+      <tspan class="g">srujan@gmu</tspan><tspan class="b">:</tspan><tspan class="k">~</tspan><tspan class="b">$ </tspan>
+    </text>
+    <rect class="cursor" x="128" y="296" width="8" height="14" fill="#D4AF37" />
+  </g>
+</svg>
